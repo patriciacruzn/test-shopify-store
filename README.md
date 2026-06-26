@@ -1,2 +1,2 @@
 # test-shopify-store
-new store
+new store test
